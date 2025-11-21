@@ -6,8 +6,8 @@ Python Backend Developer — FastAPI • Django • SQLAlchemy • PostgreSQL �
 🔭 Current Project: Authentication + User Management API (FastAPI + PostgreSQL)
 ⚙️ Backend Skills: building secure APIs, OTP login, JWT auth, DB models, async tasks
 🌱 Learning: Docker, CI/CD (GitHub Actions), system design basics
-📫 Reach me at: your email here
-🌐 Portfolio / LinkedIn: add links here
+📫 Reach me at: garamanoj538@gmail.com
+🌐 Portfolio / LinkedIn: [add links here(https://www.linkedin.com/in/manoj-gara)
 
 🚀 Tech Stack
 
